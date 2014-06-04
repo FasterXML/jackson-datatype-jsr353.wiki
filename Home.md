@@ -16,4 +16,4 @@ Note: only needed if using a build system that requires local jars; otherwise yo
 
 Also note that typically minor versions of Jackson components need to match, although usually older version of annotations will work with newer core versions (assuming same major version).
 
-* 2.4.0: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jjackson-datatype-jsr353/2.4.0/jackson-datatype-jsr353-2.4.0.jar]] (03-Jun-2014)
+* [[2.4.0 (jar) | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jjackson-datatype-jsr353/2.4.0/jackson-datatype-jsr353-2.4.0.jar]] (03-Jun-2014)
